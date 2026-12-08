@@ -18,27 +18,7 @@ analysis, remediation planning, approval, remediation, and reporting.
 
 ------------------------------------------------------------------------
 
-# 🎥 Live Project Demonstration
 
-## Full Working Demo Video
-
-### ▶️ Part 1
-[Watch Autonomous CloudOps AI Platform Demo — Part 1](https://drive.google.com/file/d/1Zje8l1uIW45qLUn0nWP6Aw56BLSBObe1/view?usp=drive_link)
-
-### ▶️ Part 2
-[Watch Autonomous CloudOps AI Platform Demo — Part 2](https://drive.google.com/file/d/1_9MC9aTEWA64moes8mVNaWbhleTUevIF/view?usp=drive_link)
-
-The demonstration covers:
-
-- FastAPI Swagger/OpenAPI workflows
-- CloudWatch alert ingestion
-- AI-agent orchestration using LangGraph
-- RAG-based diagnostic workflows
-- Grafana observability dashboards
-- Incident and remediation workflow visualization
-- AWS infrastructure integration
-- Container and deployment configuration
-------------------------------------------------------------------------
 
 # 📸 Platform Screenshots
 
@@ -72,19 +52,6 @@ Validation](images/swagger.ui/swagger-response-validation.png)
 ### Swagger Overview
 
 ![Swagger Overview](images/swagger.ui/swagger-overview.png)
-
-------------------------------------------------------------------------
-
-# 🚨 Incident & Remediation Evidence
-
-## CloudWatch Alarm
-
-![CloudWatch Alarm](images/Alarms/Screenshot%202026-09-27%20111134.png)
-
-## Remediation Result
-
-![Remediation
-Result](images/Remediation%20Result/Screenshot%202026-09-27%20114106.png)
 
 ------------------------------------------------------------------------
 
